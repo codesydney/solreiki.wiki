@@ -12,7 +12,7 @@ Most of our code will be inside the Template layer (ie. HTML/CSS/JS). In fact, t
 ## How to run the app locally
 ![image](https://user-images.githubusercontent.com/7553347/78961159-e3959100-7b33-11ea-945d-d91ae77958f1.png)
 1. Clone the GitHub repository.
-2. Check if you have python (v3.7 at least) ```python python --version ```
-3. Install Flask  ```python pip install flask ``` 
-4. Run the app ```python python app.py ```
-5. Open a browser and go to ```python http://127.0.0.1:5000/ ```
+2. Check if you have python (v3.7 at least) ``` python --version ```
+3. Install Flask  ``` pip install flask ``` 
+4. Run the app ``` python app.py ```
+5. Open a browser and go to ``` http://127.0.0.1:5000/ ```
