@@ -7,7 +7,7 @@ You can see the separation of concerns among the Model(which deals with data), V
 
 ## How MVT looks like in our SolReiki project scaffold
 ![image](https://user-images.githubusercontent.com/7553347/78960787-733a4000-7b32-11ea-82a4-16549e7e27e3.png)
-Most of our code will be inside the Template layer (ie. HTML/CSS/JS). In fact, there is not that much in the View layer and not yet in Model layer as well as we do not have any database as yet. Once we have some JS, it should be located under /static/js folder. 
+Most of our code will be inside the Template layer (ie. HTML/CSS/JS). In fact, there is not that much in the View layer and not yet in Model layer as we do not have any database as yet. Once we have some JS, it should be located under /static/js folder. 
 
 ## How to run the app locally
 ![image](https://user-images.githubusercontent.com/7553347/78961159-e3959100-7b33-11ea-945d-d91ae77958f1.png)
